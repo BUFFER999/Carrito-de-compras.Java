@@ -29,21 +29,4 @@ Ejecuta la aplicación:
 
 Bash
 mvn exec:java -Dexec.mainClass="com.carrito.App"
-Desarrollado por: Jhoan Sebastián Agudelo - ADSO 💻
-
-
----
-
-### 💡 Un pequeño consejo técnico:
-
-En tu archivo `Producto.java`, tienes una validación en `setPrecio` para que no sea menor a 0. ¡Eso está genial! Como reto adicional, podrías hacer lo mismo con la **cantidad**, asegurándote de que no se puedan vender "0" o cantidades negativas de un producto.
-
-Por ejemplo:
-```java
-public void setCantidad(int cantidad) {
-    if (cantidad > 0) {
-        this.cantidad = cantidad;
-    } else {
-        System.out.println("La cantidad debe ser al menos 1");
-    }
-}
+Desarrollado por: Jhoan Sebastián Agudelo - ADSO 3311973💻
