@@ -1,9 +1,4 @@
-Este código está excelente, Jhoan. Refleja muy bien el uso de Encapsulamiento y el manejo de objetos dentro de una lista dinámica. Con esta base, tu README debe ser claro y destacar estas habilidades técnicas.
 
-Aquí tienes el contenido para el README.md de tu proyecto de Carrito de Compras:
-
-📝 Contenido para tu README.md
-Markdown
 # 🛒 Sistema de Carrito de Compras - Java POO
 
 Este proyecto simula el funcionamiento de un carrito de compras básico, permitiendo la gestión de productos, cantidades y el cálculo automático de totales. Desarrollado como parte de las actividades prácticas del programa **ADSO**.
